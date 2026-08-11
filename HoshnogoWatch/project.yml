@@ -1,0 +1,47 @@
+name: HoshnogoWatch
+options:
+  bundleIdPrefix: mn.hoshnogo
+  deploymentTarget:
+    watchOS: "10.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: KPZGKFZX2G
+    TARGETED_DEVICE_FAMILY: "4"
+targets:
+  Hoshnogo:
+    type: application
+    platform: watchOS
+    sources:
+      - App
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: mn.hoshnogo.watchapp
+        INFOPLIST_FILE: App/Info.plist
+        ENABLE_PREVIEWS: YES
+    dependencies:
+      - target: HoshnogoWidgets
+        embed: true
+  HoshnogoWidgets:
+    type: app-extension
+    platform: watchOS
+    sources:
+      - Widgets
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: mn.hoshnogo.watchapp.widgets
+        INFOPLIST_FILE: Widgets/Info.plist
+        SKIP_INSTALL: YES
+schemes:
+  Hoshnogo:
+    build:
+      targets:
+        Hoshnogo: all
+    run:
+      config: Debug

@@ -1,0 +1,429 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3EE895343A4BF352BF79B8E6 /* Usage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4682FA90699C3BB5214C43C /* Usage.swift */; };
+		43BD578204F60B6BAED407A1 /* HoshnogoWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EE43AFCA3F1EEA54B8551A9 /* HoshnogoWatchApp.swift */; };
+		4996E284C6F4407D8A613FAC /* HoshnogoWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46F04802C9AFFAEB2896A9DD /* HoshnogoWidgets.swift */; };
+		8FC653612C3CF6A5F7D71AD9 /* HoshnogoWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 03A3B3B11AB69D3324B9FEE6 /* HoshnogoWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		90A71E3FD828B735F33DD054 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D0A3B97C9602143D161D455 /* ContentView.swift */; };
+		BA59C7001EE8015769B86FBB /* Usage.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4682FA90699C3BB5214C43C /* Usage.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		69C8DD8602D26945A2AF4A7B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AF6A704FFFD035F4431B5929 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9A6CE40974ABF307B765F817;
+			remoteInfo = HoshnogoWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		272E171C7514340A71FFFF1A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				8FC653612C3CF6A5F7D71AD9 /* HoshnogoWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03A3B3B11AB69D3324B9FEE6 /* HoshnogoWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = HoshnogoWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B5BFCAEACF595001A86AB6B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		46F04802C9AFFAEB2896A9DD /* HoshnogoWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoshnogoWidgets.swift; sourceTree = "<group>"; };
+		59CD29D675D88147E8904685 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5D0A3B97C9602143D161D455 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9EE43AFCA3F1EEA54B8551A9 /* HoshnogoWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HoshnogoWatchApp.swift; sourceTree = "<group>"; };
+		C4682FA90699C3BB5214C43C /* Usage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Usage.swift; sourceTree = "<group>"; };
+		D50EA0A77580EAFC5503983E /* Hoshnogo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Hoshnogo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1DB74A781358DACFA67D18D3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D50EA0A77580EAFC5503983E /* Hoshnogo.app */,
+				03A3B3B11AB69D3324B9FEE6 /* HoshnogoWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7B7FC920FFBECAD93534AD30 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				C4682FA90699C3BB5214C43C /* Usage.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		85E32A7F05EC0EAEA2D7F2F0 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				46F04802C9AFFAEB2896A9DD /* HoshnogoWidgets.swift */,
+				1B5BFCAEACF595001A86AB6B /* Info.plist */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		935163A731D862D4D870BA1E = {
+			isa = PBXGroup;
+			children = (
+				DD88AD1DC133EBCA2112CA1E /* App */,
+				7B7FC920FFBECAD93534AD30 /* Shared */,
+				85E32A7F05EC0EAEA2D7F2F0 /* Widgets */,
+				1DB74A781358DACFA67D18D3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DD88AD1DC133EBCA2112CA1E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				5D0A3B97C9602143D161D455 /* ContentView.swift */,
+				9EE43AFCA3F1EEA54B8551A9 /* HoshnogoWatchApp.swift */,
+				59CD29D675D88147E8904685 /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9A6CE40974ABF307B765F817 /* HoshnogoWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4E18CC7EC448CADFD7AE34F /* Build configuration list for PBXNativeTarget "HoshnogoWidgets" */;
+			buildPhases = (
+				A2EF8ABB0B452333B3D6D26A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HoshnogoWidgets;
+			packageProductDependencies = (
+			);
+			productName = HoshnogoWidgets;
+			productReference = 03A3B3B11AB69D3324B9FEE6 /* HoshnogoWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FFB69A240F984D4A9C485F7C /* Hoshnogo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 221783587BC7DCF48B540009 /* Build configuration list for PBXNativeTarget "Hoshnogo" */;
+			buildPhases = (
+				8440AB56E7AB7137EEA92640 /* Sources */,
+				272E171C7514340A71FFFF1A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B2FAB590DC83C32238E2B18B /* PBXTargetDependency */,
+			);
+			name = Hoshnogo;
+			packageProductDependencies = (
+			);
+			productName = Hoshnogo;
+			productReference = D50EA0A77580EAFC5503983E /* Hoshnogo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AF6A704FFFD035F4431B5929 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					9A6CE40974ABF307B765F817 = {
+						DevelopmentTeam = KPZGKFZX2G;
+						ProvisioningStyle = Automatic;
+					};
+					FFB69A240F984D4A9C485F7C = {
+						DevelopmentTeam = KPZGKFZX2G;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 23FC7067E1C18E6DDDEA647A /* Build configuration list for PBXProject "HoshnogoWatch" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 935163A731D862D4D870BA1E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1DB74A781358DACFA67D18D3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FFB69A240F984D4A9C485F7C /* Hoshnogo */,
+				9A6CE40974ABF307B765F817 /* HoshnogoWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8440AB56E7AB7137EEA92640 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90A71E3FD828B735F33DD054 /* ContentView.swift in Sources */,
+				43BD578204F60B6BAED407A1 /* HoshnogoWatchApp.swift in Sources */,
+				BA59C7001EE8015769B86FBB /* Usage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A2EF8ABB0B452333B3D6D26A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4996E284C6F4407D8A613FAC /* HoshnogoWidgets.swift in Sources */,
+				3EE895343A4BF352BF79B8E6 /* Usage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B2FAB590DC83C32238E2B18B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9A6CE40974ABF307B765F817 /* HoshnogoWidgets */;
+			targetProxy = 69C8DD8602D26945A2AF4A7B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		00A15FFF5BDBF7787BEF7B2B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = mn.hoshnogo.watchapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		51CDAB81472DD43E8D94CF2B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = KPZGKFZX2G;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		60DABA16C3B4EBDD3AFFDF29 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = mn.hoshnogo.watchapp.widgets;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		79F64B919E378CC93695B9FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = KPZGKFZX2G;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		A9FD3537BD63A7A9C4FBF4B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = mn.hoshnogo.watchapp.widgets;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		ABC807B7F733F5A67DF8B617 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = mn.hoshnogo.watchapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		221783587BC7DCF48B540009 /* Build configuration list for PBXNativeTarget "Hoshnogo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00A15FFF5BDBF7787BEF7B2B /* Debug */,
+				ABC807B7F733F5A67DF8B617 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		23FC7067E1C18E6DDDEA647A /* Build configuration list for PBXProject "HoshnogoWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				79F64B919E378CC93695B9FB /* Debug */,
+				51CDAB81472DD43E8D94CF2B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D4E18CC7EC448CADFD7AE34F /* Build configuration list for PBXNativeTarget "HoshnogoWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				60DABA16C3B4EBDD3AFFDF29 /* Debug */,
+				A9FD3537BD63A7A9C4FBF4B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AF6A704FFFD035F4431B5929 /* Project object */;
+}
